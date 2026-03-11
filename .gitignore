@@ -1,0 +1,21 @@
+# Entorno virtual
+env/
+venv/
+ENV/
+
+# Python cache
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# VS Code
+.vscode/
+
+# Distribución / Empaquetado
+dist/
+build/
+*.egg-info/
+
+# Recursos temporales del sistema
+.DS_Store
+Thumbs.db
